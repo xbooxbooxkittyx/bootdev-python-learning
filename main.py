@@ -1,2 +1,3 @@
 def total_xp(level, xp_to_add):
-    pass
+    total_xp = (level * 100) + xp_to_add
+    return total_xp
